@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Money Tracker Ultimate</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="navbar">
+<h2>💰 Pocket Money Tracker</h2>
+<button onclick="toggleMode()">🌙</button>
+</div>
+
+<section class="section" id="signupSection">
+<div class="card">
+<h2>Sign Up</h2>
+<input id="signupName" placeholder="Username">
+<input type="password" id="signupPass" placeholder="Password">
+<button onclick="signup()">Sign Up</button>
+<p onclick="showLogin()">Login</p>
+</div>
+</section>
+
+<section class="section hidden" id="loginSection">
+<div class="card">
+<h2>Login</h2>
+<input id="loginName">
+<input type="password" id="loginPass">
+<button onclick="login()">Login</button>
+</div>
+</section>
+
+<section class="section hidden" id="dashboardSection">
+<div class="card">
+
+<h2 id="welcome"></h2>
+
+<input id="money" placeholder="Set Budget">
+<button onclick="setMoney()">Set Budget</button>
+
+<select id="expenseName">
+<option>Food</option>
+<option>Shopping</option>
+<option>Travel</option>
+<option>Medical</option>
+</select>
+
+<input id="amount" placeholder="Amount">
+<input id="location" placeholder="Location (Home/Mall)">
+<button onclick="addExpense()">Add</button>
+
+<button onclick="startVoice()">🎤 Voice</button>
+
+<h3 id="balance"></h3>
+
+<div id="expenseList"></div>
+
+<input id="whatif" placeholder="What if amount">
+<button onclick="whatIf()">Simulate</button>
+
+<select id="currency" onchange="convertCurrency()">
+<option value="INR">₹ INR</option>
+<option value="USD">$ USD</option>
+<option value="EUR">€ EUR</option>
+</select>
+
+<button onclick="showInsights()">Insights</button>
+<button onclick="downloadPDF()">Download</button>
+
+<div id="calendarView"></div>
+<div id="aiBox"></div>
+
+<canvas id="chart"></canvas>
+
+<button onclick="logout()">Logout</button>
+
+</div>
+</section>
+
+<button id="chatBtn" onclick="support()">💬</button>
+
+<script src="script.js"></script>
+</body>
+</html>
